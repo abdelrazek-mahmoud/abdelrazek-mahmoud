@@ -1,100 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ARZ Studio — Abdelrazek Mahmoud · Video Post-Production and 6K Filmmaking">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="ARZ Studio — Abdelrazek Mahmoud">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#110E0A"/>
-      <stop offset="55%" stop-color="#17120C"/>
-      <stop offset="100%" stop-color="#110E0A"/>
-    </linearGradient>
-    <radialGradient id="amberGlowLeft" cx="18%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#DB9B3E" stop-opacity="0.22"/>
+    <radialGradient id="amberGlowLeft" cx="18%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#EAAD54" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#DB9B3E" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#110E0A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberGlowRight" cx="84%" cy="72%" r="44%">
+      <stop offset="0%" stop-color="#F5C77A" stop-opacity="0.16"/>
       <stop offset="55%" stop-color="#CC862E" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#110E0A" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="amberGlowRight" cx="84%" cy="78%" r="46%">
-      <stop offset="0%" stop-color="#EAAD54" stop-opacity="0.20"/>
-      <stop offset="55%" stop-color="#DB9B3E" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#110E0A" stop-opacity="0"/>
+    <radialGradient id="bokehSoft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5C77A" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#DB9B3E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#DB9B3E" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="goldTextGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="goldTitle" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F5C77A"/>
-      <stop offset="48%" stop-color="#EAAD54"/>
+      <stop offset="50%" stop-color="#EAAD54"/>
       <stop offset="100%" stop-color="#DB9B3E"/>
     </linearGradient>
-    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="amberRule" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#DB9B3E" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#DB9B3E" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#F5C77A" stop-opacity="1"/>
-      <stop offset="80%" stop-color="#DB9B3E" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#EAAD54" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#DB9B3E" stop-opacity="0"/>
     </linearGradient>
-    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="8"/>
-    </filter>
-    <pattern id="cinemaGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DB9B3E" stroke-opacity="0.045" stroke-width="1"/>
-    </pattern>
   </defs>
 
-  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#cinemaGrid)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#amberGlowLeft)"/>
-  <rect width="1200" height="320" rx="14" fill="url(#amberGlowRight)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="13.5" fill="none" stroke="#DB9B3E" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Dark Cinema Canvas -->
+  <rect width="1200" height="320" rx="16" fill="#110E0A"/>
+  <rect width="1200" height="320" rx="16" fill="url(#amberGlowLeft)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#amberGlowRight)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="none" stroke="#DB9B3E" stroke-opacity="0.32" stroke-width="1"/>
 
-  <g filter="url(#softBlur)">
-    <circle cx="145" cy="72" r="22" fill="#DB9B3E" opacity="0.22"/>
-    <circle cx="235" cy="245" r="14" fill="#EAAD54" opacity="0.18"/>
-    <circle cx="985" cy="82" r="18" fill="#F5C77A" opacity="0.16"/>
-    <circle cx="1078" cy="238" r="26" fill="#DB9B3E" opacity="0.20"/>
-    <circle cx="615" cy="44" r="11" fill="#EAAD54" opacity="0.15"/>
-  </g>
-  <g>
-    <circle cx="118" cy="112" r="2.2" fill="#F5C77A" opacity="0.7"/>
-    <circle cx="182" cy="56" r="1.6" fill="#EAAD54" opacity="0.55"/>
-    <circle cx="1032" cy="64" r="2.0" fill="#F5C77A" opacity="0.65"/>
-    <circle cx="1096" cy="148" r="1.8" fill="#DB9B3E" opacity="0.6"/>
-    <circle cx="944" cy="264" r="1.6" fill="#EAAD54" opacity="0.5"/>
-    <circle cx="268" cy="272" r="1.8" fill="#DB9B3E" opacity="0.5"/>
+  <!-- Subtle Ambient Bokeh Glow Dots -->
+  <g opacity="0.78">
+    <circle cx="98" cy="86" r="22" fill="url(#bokehSoft)" opacity="0.45"/>
+    <circle cx="148" cy="142" r="9" fill="#EAAD54" opacity="0.28"/>
+    <circle cx="74" cy="212" r="14" fill="url(#bokehSoft)" opacity="0.38"/>
+    <circle cx="188" cy="64" r="5" fill="#F5C77A" opacity="0.35"/>
+    <circle cx="1104" cy="96" r="24" fill="url(#bokehSoft)" opacity="0.42"/>
+    <circle cx="1044" cy="156" r="10" fill="#DB9B3E" opacity="0.26"/>
+    <circle cx="1132" cy="214" r="16" fill="url(#bokehSoft)" opacity="0.35"/>
+    <circle cx="1012" cy="68" r="5" fill="#F5C77A" opacity="0.32"/>
+    <circle cx="290" cy="48" r="4" fill="#DB9B3E" opacity="0.25"/>
+    <circle cx="910" cy="48" r="4" fill="#EAAD54" opacity="0.25"/>
   </g>
 
-  <g fill="none" stroke="#DB9B3E" stroke-width="2.2" stroke-linecap="square" opacity="0.88">
-    <path d="M 30 56 L 30 30 L 56 30"/>
-    <path d="M 1144 30 L 1170 30 L 1170 56"/>
-    <path d="M 30 264 L 30 290 L 56 290"/>
-    <path d="M 1144 290 L 1170 290 L 1170 264"/>
+  <!-- Cinema Viewfinder Corner Brackets -->
+  <g stroke="#DB9B3E" stroke-width="2" fill="none" stroke-linecap="square">
+    <!-- Top-Left -->
+    <path d="M 28 54 L 28 28 L 54 28"/>
+    <!-- Top-Right -->
+    <path d="M 1146 28 L 1172 28 L 1172 54"/>
+    <!-- Bottom-Left -->
+    <path d="M 28 266 L 28 292 L 54 292"/>
+    <!-- Bottom-Right -->
+    <path d="M 1146 292 L 1172 292 L 1172 266"/>
   </g>
 
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.6">
-    <circle cx="62" cy="48" r="3.5" fill="#DB9B3E"/>
-    <text x="74" y="52" fill="#B8AA96">REC · 6K RAW · DWG</text>
-    <text x="1138" y="52" text-anchor="end" fill="#B8AA96">MANSOURA, EG · REMOTE WORLDWIDE</text>
+  <!-- Subtle Cinema HUD Metadata -->
+  <text x="68" y="43" fill="#B8AA96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2">MANSOURA, EGYPT · REMOTE WORLDWIDE</text>
+  <g transform="translate(1018, 39)">
+    <circle cx="0" cy="-4" r="4" fill="#DB9B3E"/>
+    <text x="12" y="0" fill="#EAAD54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">6K RAW · DWG</text>
   </g>
 
-  <text x="600" y="132" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="11" fill="url(#goldTextGrad)">ARZ STUDIO</text>
+  <!-- Center Brand Lockup -->
+  <text x="600" y="108" text-anchor="middle" fill="url(#goldTitle)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="8">ARZ STUDIO</text>
+  <text x="600" y="140" text-anchor="middle" fill="#F5F0E8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="5.5">ABDELRAZEK MAHMOUD</text>
+  <text x="600" y="168" text-anchor="middle" fill="#B8AA96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" letter-spacing="0.8">Senior Video Post-Production · Color Grading · Bilingual 3D &amp; AI Motion · Field Cinematography</text>
 
-  <text x="600" y="168" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="3.6" fill="#F5F0E8">ABDELRAZEK MAHMOUD · VIDEO POST-PRODUCTION &amp; 6K FILMMAKING</text>
+  <!-- Divider Accent -->
+  <rect x="310" y="185" width="580" height="1" fill="url(#amberRule)"/>
 
-  <rect x="330" y="185" width="540" height="1.5" fill="url(#accentRule)"/>
+  <!-- 4 Core Pillars Amber Pills -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">
+    <!-- Pill 1 -->
+    <rect x="64" y="206" width="256" height="36" rx="18" fill="#1F1812" stroke="#DB9B3E" stroke-width="1"/>
+    <text x="192" y="229" fill="#F5C77A">Premiere Pro Video Editing</text>
 
-  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">
-    <rect x="75" y="206" width="252" height="34" rx="17" fill="#1F1812" stroke="#DB9B3E" stroke-width="1.2"/>
-    <circle cx="95" cy="223" r="3" fill="#EAAD54"/>
-    <text x="206" y="227.5" text-anchor="middle" fill="#F5F0E8">Premiere Pro Video Editing</text>
+    <!-- Pill 2 -->
+    <rect x="336" y="206" width="256" height="36" rx="18" fill="#1F1812" stroke="#DB9B3E" stroke-width="1"/>
+    <text x="464" y="229" fill="#F5C77A">DaVinci Resolve (DWG) Color</text>
 
-    <rect x="341" y="206" width="252" height="34" rx="17" fill="#1F1812" stroke="#DB9B3E" stroke-width="1.2"/>
-    <circle cx="361" cy="223" r="3" fill="#EAAD54"/>
-    <text x="472" y="227.5" text-anchor="middle" fill="#F5F0E8">DaVinci Resolve (DWG) Color</text>
+    <!-- Pill 3 -->
+    <rect x="608" y="206" width="256" height="36" rx="18" fill="#1F1812" stroke="#DB9B3E" stroke-width="1"/>
+    <text x="736" y="229" fill="#F5C77A">Bilingual 3D &amp; AI Motion</text>
 
-    <rect x="607" y="206" width="252" height="34" rx="17" fill="#1F1812" stroke="#DB9B3E" stroke-width="1.2"/>
-    <circle cx="627" cy="223" r="3" fill="#EAAD54"/>
-    <text x="738" y="227.5" text-anchor="middle" fill="#F5F0E8">Bilingual 3D &amp; AI Motion</text>
-
-    <rect x="873" y="206" width="252" height="34" rx="17" fill="#1F1812" stroke="#DB9B3E" stroke-width="1.2"/>
-    <circle cx="893" cy="223" r="3" fill="#EAAD54"/>
-    <text x="1004" y="227.5" text-anchor="middle" fill="#F5F0E8">Nikon ZR 6K RAW Cinema</text>
+    <!-- Pill 4 -->
+    <rect x="880" y="206" width="256" height="36" rx="18" fill="#1F1812" stroke="#DB9B3E" stroke-width="1"/>
+    <text x="1008" y="229" fill="#F5C77A">6K RAW Cinematography</text>
   </g>
 
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="2.2">
-    <text x="600" y="280" text-anchor="middle" fill="#EAAD54">arz-portfolio.me</text>
-  </g>
+  <!-- Canonical Domain Footer -->
+  <text x="600" y="282" text-anchor="middle" fill="#EAAD54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2.4">arz-portfolio.me</text>
 </svg>
