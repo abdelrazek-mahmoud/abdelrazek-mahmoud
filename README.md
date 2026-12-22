@@ -14,8 +14,14 @@
   <a href="https://clutch.co/profile/arz-studio">
     <img src="https://img.shields.io/badge/Clutch-ARZ%20Studio-DB9B3E?style=for-the-badge&labelColor=1F1812" alt="Clutch Profile" />
   </a>
+  <a href="https://www.crunchbase.com/organization/arz-studio">
+    <img src="https://img.shields.io/badge/Crunchbase-ARZ%20Studio-DB9B3E?style=for-the-badge&labelColor=1F1812&logo=crunchbase&logoColor=F5C77A" alt="Crunchbase Organization" />
+  </a>
   <a href="https://www.youtube.com/@ARZsEdits">
     <img src="https://img.shields.io/badge/YouTube-%40ARZsEdits-DB9B3E?style=for-the-badge&labelColor=1F1812&logo=youtube&logoColor=F5C77A" alt="YouTube @ARZsEdits" />
+  </a>
+  <a href="https://www.linkedin.com/company/arz-studio/">
+    <img src="https://img.shields.io/badge/LinkedIn%20Company-ARZ%20Studio-DB9B3E?style=for-the-badge&labelColor=1F1812&logo=linkedin&logoColor=F5C77A" alt="LinkedIn Company Page" />
   </a>
   <a href="https://www.linkedin.com/in/arz-studio/">
     <img src="https://img.shields.io/badge/LinkedIn-ARZ%20Studio-DB9B3E?style=for-the-badge&labelColor=1F1812&logo=linkedin&logoColor=F5C77A" alt="LinkedIn" />
@@ -81,5 +87,5 @@
 ---
 
 <p align="center">
-  <sub><strong>ARZ Studio</strong> · Global Commercial Video Editor, DaVinci Resolve Colorist, 3D Motion Designer &amp; 6K Filmmaker · <a href="https://arz-portfolio.me/">arz-portfolio.me</a> · <a href="https://clutch.co/profile/arz-studio">Clutch</a> · <a href="mailto:abdelrazek@arz-portfolio.me">abdelrazek@arz-portfolio.me</a></sub>
+  <sub><strong>ARZ Studio</strong> · Global Commercial Video Editor, DaVinci Resolve Colorist, 3D Motion Designer &amp; 6K Filmmaker · <a href="https://arz-portfolio.me/">arz-portfolio.me</a> · <a href="https://clutch.co/profile/arz-studio">Clutch</a> · <a href="https://www.crunchbase.com/organization/arz-studio">Crunchbase</a> · <a href="https://www.linkedin.com/company/arz-studio/">LinkedIn Company</a> · <a href="mailto:abdelrazek@arz-portfolio.me">abdelrazek@arz-portfolio.me</a></sub>
 </p>
